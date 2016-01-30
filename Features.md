@@ -22,4 +22,4 @@ Features:
 * Powersuspend Treiber
 * Software CRC Control (Standard:deaktiviert)
 * USB-Gadget: Tablet als Tastatur oder Maus verwenden
-* Diverse Optimierungen
+* Diverse Optimierungen (z.B: Netzwerk Tweaks, CPU L2 Cache, ext4 tweaks, Patches von Nvidia ...)
