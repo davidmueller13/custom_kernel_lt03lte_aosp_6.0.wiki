@@ -8,18 +8,18 @@ Features:
 * i/o-Scheduler: FIOPS, ZEN, SIO, VR, FIFO (Standard: tweaked Deadline)
 * Hotplugs: MSM Hotplug, Zen Decision, AutoSMP
 * Intelli Thermal
-* Debugging deaktiviert
+* Debugging zum Großteil deaktiviert
 * Andreno Idler
 * Simple GPU Algorithm
 * KCAL - Advanced color control for Qualcomm MDSS
 * Sound Control
 * UKSM
-* Gentle Fair Sleeper Control (Standard:deaktiviert)
+* Gentle Fair Sleeper deaktiviert
 * ARCH_POWER aktiviert
 * CPU Core Control
 * Dynamic FSync
 * Alucard Touchboost
 * Powersuspend Treiber
-* Software CRC Control (Standard:deaktiviert)
+* Software CRC Control deaktiviert
 * USB-Gadget: Tablet als Tastatur oder Maus verwenden
 * Diverse Optimierungen (z.B: Netzwerk Tweaks, CPU L2 Cache, ext4 tweaks, Patches von Nvidia ...)
