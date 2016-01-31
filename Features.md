@@ -7,6 +7,7 @@ Features:
 * Governors: Alucard, Nightmare, Hyper, Pegasusq, Intelliactive, Darkness, Xperience (Standard:)
 * i/o-Scheduler: FIOPS, ZEN, SIO, VR, FIFO (Standard: tweaked Deadline)
 * Hotplugs: MSM Hotplug, Zen Decision, AutoSMP
+* Voltage Control
 * Intelli Thermal
 * Debugging zum Großteil deaktiviert
 * Andreno Idler
